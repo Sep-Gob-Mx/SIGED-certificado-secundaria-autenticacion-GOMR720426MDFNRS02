@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-GOMR720426MDFNRS02
+GOMR720426MDFNRS02
